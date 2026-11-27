@@ -51,17 +51,6 @@ repos:
         stages:
           - pre-push
 
-      - id: contrib-metadata-model-extensions-datahub-demo-dataset-governance-validator-spotless
-        name: contrib/metadata-model-extensions/datahub-demo-dataset-governance-validator
-          Spotless Apply
-        entry: ./gradlew :contrib:metadata-model-extensions:datahub-demo-dataset-governance-validator:spotlessApply
-          -x generateGitPropertiesGlobal
-        language: system
-        files: ^contrib/metadata-model-extensions/datahub-demo-dataset-governance-validator/.*\.java$
-        pass_filenames: false
-        stages:
-          - pre-push
-
       - id: datahub-frontend-spotless
         name: datahub-frontend Spotless Apply
         entry: ./gradlew :datahub-frontend:spotlessApply -x generateGitPropertiesGlobal
